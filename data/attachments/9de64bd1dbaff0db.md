@@ -1,0 +1,843 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: search..spec.js >> Тестирование поиска на сайте Третьяковской галереи >> Повторное использование поиска - Пушкин -> Италия
+- Location: tests/search..spec.js:7:3
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://www.tretyakovgallery.ru/?lang=ru", waiting until "load"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - link "170 лет" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "Третьяковская галерея. Главная страница" [ref=e16] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e20]:
+        - list [ref=e21]:
+          - listitem [ref=e22]:
+            - link "Купить билет" [ref=e23] [cursor=pointer]:
+              - /url: /tickets/afisha/
+          - listitem [ref=e29]:
+            - link "Стать другом" [ref=e30] [cursor=pointer]:
+              - /url: /support/drug-tretyakovki/
+          - listitem [ref=e41]:
+            - link "Интернет-магазин" [ref=e42] [cursor=pointer]:
+              - /url: https://shop.tretyakovgallery.ru/?utm_source=saitgtg&utm_medium=referral&utm_campaign=saitgtglinktoshop&utm_content=knopka1
+        - list [ref=e49]:
+          - listitem [ref=e50]:
+            - button "Переключить на версию для слабовидящих" [ref=e51] [cursor=pointer]
+          - listitem [ref=e55]:
+            - button "Оповещения" [ref=e56] [cursor=pointer]:
+              - generic [ref=e60]: "4"
+          - listitem [ref=e61]:
+            - button "Поиск" [ref=e62] [cursor=pointer]
+          - listitem [ref=e66]:
+            - button "Выбрать язык" [ref=e67] [cursor=pointer]:
+              - text: ru
+              - generic [ref=e68]: expand_more
+    - list [ref=e71]:
+      - listitem [ref=e72]:
+        - link "Посетителям" [ref=e73] [cursor=pointer]:
+          - /url: /museums/
+      - listitem [ref=e74]:
+        - link "Выставки" [ref=e75] [cursor=pointer]:
+          - /url: /exhibitions/
+      - listitem [ref=e76]:
+        - link "События" [ref=e77] [cursor=pointer]:
+          - /url: /events/
+      - listitem [ref=e78]:
+        - link "Нам 170 лет" [ref=e79] [cursor=pointer]:
+          - /url: /anniversary/
+      - listitem [ref=e80]:
+        - link "Кино" [ref=e81] [cursor=pointer]:
+          - /url: /cinema/
+      - listitem [ref=e82]:
+        - link "Программы и абонементы" [ref=e83] [cursor=pointer]:
+          - /url: /edu/
+      - listitem [ref=e84]:
+        - link "Коллекция" [ref=e85] [cursor=pointer]:
+          - /url: https://my.tretyakov.ru/app/gallery/?utm_source=saitgtg&utm_medium=referral&utm_campaign=mainmenu&utm_content=collection
+      - listitem [ref=e86]:
+        - link "Поддержать музей" [ref=e87] [cursor=pointer]:
+          - /url: /support/
+      - listitem [ref=e88]:
+        - link "О музее" [ref=e89] [cursor=pointer]:
+          - /url: /about/mission/
+    - generic [ref=e91]:
+      - generic [ref=e93]:
+        - button "Закрыть оповещение" [ref=e94] [cursor=pointer]
+        - generic [ref=e99]: Режим работы в новогодние праздники
+        - link "Подробнее" [ref=e101] [cursor=pointer]:
+          - /url: /news/rezhim-raboty-tretyakovskoy-galerei-v-novogodnie-prazdniki-27/
+      - generic [ref=e103]:
+        - button "Закрыть оповещение" [ref=e104] [cursor=pointer]
+        - generic [ref=e109]: Уважаемые посетители!
+        - generic [ref=e110]: 23 декабря корпус на Кадашёвской набережной (Кадашёвская набережная, 12) будет работать до 18:00 (вход и кассы до 17:00)
+  - generic [ref=e112]:
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - link "Русский стиль 15 декабря 2026 27 июня 2027 Купить билет" [ref=e118] [cursor=pointer]:
+          - /url: /exhibitions/o/russkiy-stil/
+          - generic [ref=e122]:
+            - generic [ref=e124]: Русский стиль
+            - generic [ref=e126]:
+              - generic [ref=e127]: 15 декабря 2026
+              - generic [ref=e131]: 27 июня 2027
+            - link "Купить билет" [ref=e132]:
+              - /url: /tickets/#/buy/event/53298
+        - link "Лев Бакст 10 ноября 2026 18 апреля 2027 Купить билет" [ref=e134] [cursor=pointer]:
+          - /url: /exhibitions/o/vystavka-lev-bakst/
+          - generic [ref=e138]:
+            - generic [ref=e140]: Лев Бакст
+            - generic [ref=e142]:
+              - generic [ref=e143]: 10 ноября 2026
+              - generic [ref=e147]: 18 апреля 2027
+            - link "Купить билет" [ref=e148]:
+              - /url: /tickets/#/buy/event/51382
+        - link "Стили и направления. От авангарда до цифрового искусства 24 ноября 2026 28 марта 2027 Купить билет" [ref=e150] [cursor=pointer]:
+          - /url: /exhibitions/o/stili-i-napravleniya-ot-avangarda-do-tsifrovogo-iskusstva/
+          - generic [ref=e154]:
+            - generic [ref=e156]: Стили и направления. От авангарда до цифрового искусства
+            - generic [ref=e158]:
+              - generic [ref=e159]: 24 ноября 2026
+              - generic [ref=e163]: 28 марта 2027
+            - link "Купить билет" [ref=e164]:
+              - /url: /tickets/#/buy/event/52943
+        - link "Дмитрий Цаплин. Триумф и забвение 4 декабря 2026 30 мая 2027 Купить билет" [ref=e166] [cursor=pointer]:
+          - /url: /exhibitions/o/dmitriy-tsaplin-triumf-i-zabvenie/
+          - generic [ref=e170]:
+            - generic [ref=e172]: Дмитрий Цаплин. Триумф и забвение
+            - generic [ref=e174]:
+              - generic [ref=e175]: 4 декабря 2026
+              - generic [ref=e179]: 30 мая 2027
+            - link "Купить билет" [ref=e180]:
+              - /url: /tickets/#/buy/event/53178
+        - link "Семейный новогодний музыкальный спектакль «Ёлка у Третьяковых» 12 декабря 2026 7 января 2027 Купить билет" [ref=e182] [cursor=pointer]:
+          - /url: /edu/o/semeynyy-novogodniy-muzykalnyy-spektakl-yelka-u-tretyakovykh-/
+          - generic [ref=e186]:
+            - generic [ref=e188]: Семейный новогодний музыкальный спектакль «Ёлка у Третьяковых»
+            - generic [ref=e190]:
+              - generic [ref=e191]: 12 декабря 2026
+              - generic [ref=e195]: 7 января 2027
+            - link "Купить билет" [ref=e196]:
+              - /url: /tickets/#/buy/event/51116
+        - link "Музейный маршрут для всей семьи Подробнее" [ref=e198] [cursor=pointer]:
+          - /url: /exhibitions/o/muzeynyy-marshrut-dlya-vsey-semi-7-shedevrov/
+          - generic [ref=e202]:
+            - generic [ref=e204]: Музейный маршрут для всей семьи
+            - link "Подробнее" [ref=e205]:
+              - /url: /exhibitions/o/muzeynyy-marshrut-dlya-vsey-semi-7-shedevrov/
+        - link "Опрос к 170‑летию Третьяковской галереи Проголосовать" [ref=e207] [cursor=pointer]:
+          - /url: /survey
+          - generic [ref=e211]:
+            - generic [ref=e213]: Опрос к 170‑летию Третьяковской галереи
+            - link "Проголосовать" [ref=e214]:
+              - /url: /survey
+      - generic [ref=e215]:
+        - button "Previous slide" [ref=e216] [cursor=pointer]
+        - generic [ref=e219]: 6 / 7
+        - button "Next slide" [ref=e220] [cursor=pointer]
+    - generic [ref=e224]:
+      - heading "Третьяковская галерея — одиннадцать веков русского искусства" [level=1] [ref=e225]
+      - generic [ref=e227]:
+        - generic [ref=e228]: "Фильтр:"
+        - list [ref=e230]:
+          - listitem [ref=e231]:
+            - generic [ref=e232] [cursor=pointer]: "#Все"
+          - listitem [ref=e233]:
+            - generic [ref=e234] [cursor=pointer]: "#Комплекс"
+          - listitem [ref=e235]:
+            - generic [ref=e236] [cursor=pointer]: "#Здание"
+          - listitem [ref=e237]:
+            - generic [ref=e238] [cursor=pointer]: "#Малый музей"
+          - listitem [ref=e239]:
+            - generic [ref=e240] [cursor=pointer]: "#Филиал"
+      - generic [ref=e242]:
+        - generic [ref=e243]:
+          - generic [ref=e245]:
+            - link [ref=e246] [cursor=pointer]:
+              - /url: /for-visitors/museums/istoricheskoe-zdanie/
+            - link "Третьяковская галерея" [ref=e247] [cursor=pointer]:
+              - /url: /for-visitors/museums/istoricheskoe-zdanie/
+            - 'button "Сегодня: 10:00 — 21:00 (кассы и вход до 20:00)" [ref=e251] [cursor=pointer]':
+              - generic [ref=e252]:
+                - generic [ref=e256]: "Сегодня:"
+                - strong [ref=e257]: 10:00 — 21:00 (кассы и вход до 20:00)
+              - generic [aria-hidden] [ref=e259]: 󰅀
+            - generic [ref=e260]: г. Москва, Лаврушинский переулок, 10
+            - generic [ref=e266]: Древнерусское искусство XII—XVII веков, русская живопись, скульптура и графика XVIII — начала ХХ века, декоративно-прикладное искусство, выставки классического искусства, концерты
+            - generic [ref=e267]:
+              - link "Подробнее" [ref=e268] [cursor=pointer]:
+                - /url: /for-visitors/museums/istoricheskoe-zdanie/
+              - link "Купить билет" [ref=e269] [cursor=pointer]:
+                - /url: /exhibitions/o/shedevry-russkogo-iskusstva-xi-nachala-xx-veka/
+          - generic [ref=e271]:
+            - link [ref=e272] [cursor=pointer]:
+              - /url: /for-visitors/museums/novaya-tretyakovka/
+            - link "Новая Третьяковка" [ref=e273] [cursor=pointer]:
+              - /url: /for-visitors/museums/novaya-tretyakovka/
+            - 'button "Сегодня: 10:00 — 21:00 (кассы и вход до 20:00)" [ref=e277] [cursor=pointer]':
+              - generic [ref=e278]:
+                - generic [ref=e282]: "Сегодня:"
+                - strong [ref=e283]: 10:00 — 21:00 (кассы и вход до 20:00)
+              - generic [aria-hidden] [ref=e285]: 󰅀
+            - generic [ref=e286]: г. Москва, Крымский Вал, 10
+            - generic [ref=e292]: Шедевры искусства ХХ столетия и актуальные течения XXI века — авангард, соцреализм, нонконформизм.
+            - generic [ref=e293]:
+              - link "Подробнее" [ref=e294] [cursor=pointer]:
+                - /url: /for-visitors/museums/novaya-tretyakovka/
+              - link "Купить билет" [ref=e295] [cursor=pointer]:
+                - /url: /exhibitions/o/iskusstvo-khkh-veka/
+          - generic [ref=e297]:
+            - link [ref=e298] [cursor=pointer]:
+              - /url: /for-visitors/museums/inzhenernyy-korpus/
+            - link "Инженерный корпус" [ref=e299] [cursor=pointer]:
+              - /url: /for-visitors/museums/inzhenernyy-korpus/
+            - 'button "Сегодня: 10:00 — 21:00 (кассы и вход до 20:00)" [ref=e303] [cursor=pointer]':
+              - generic [ref=e304]:
+                - generic [ref=e308]: "Сегодня:"
+                - strong [ref=e309]: 10:00 — 21:00 (кассы и вход до 20:00)
+              - generic [aria-hidden] [ref=e311]: 󰅀
+            - generic [ref=e312]: г. Москва, Лаврушинский переулок, 12
+            - generic [ref=e318]: Временные выставки, кино и детские творческие мастерские
+            - generic [ref=e319]:
+              - link "Подробнее" [ref=e320] [cursor=pointer]:
+                - /url: /for-visitors/museums/inzhenernyy-korpus/
+              - link "Купить билет" [ref=e321] [cursor=pointer]:
+                - /url: /tickets/search-result/?set_filter=y&arrFilter_660_125769235=Y
+          - generic [ref=e323]:
+            - link [ref=e324] [cursor=pointer]:
+              - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+            - link "Корпус на Кадашёвской набережной" [ref=e325] [cursor=pointer]:
+              - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+            - 'button "Сегодня: 10:00 — 21:00 (кассы и вход до 20:00)" [ref=e329] [cursor=pointer]':
+              - generic [ref=e330]:
+                - generic [ref=e334]: "Сегодня:"
+                - strong [ref=e335]: 10:00 — 21:00 (кассы и вход до 20:00)
+              - generic [aria-hidden] [ref=e337]: 󰅀
+            - generic [ref=e338]: 119017, г. Москва, Кадашёвская набережная, 12
+            - generic [ref=e345]:
+              - link "Подробнее" [ref=e346] [cursor=pointer]:
+                - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+              - link "Купить билет" [ref=e347] [cursor=pointer]:
+                - /url: /tickets/search-result/?set_filter=y&arrFilter_660_1730695241=Y
+          - generic [ref=e349]:
+            - link [ref=e350] [cursor=pointer]:
+              - /url: /for-visitors/museums/dobryi-muzei/
+            - link "Добрый музей" [ref=e351] [cursor=pointer]:
+              - /url: /for-visitors/museums/dobryi-muzei/
+            - 'button "Сегодня: 10:00 — 18:00 (кассы и вход до 17:00)" [ref=e355] [cursor=pointer]':
+              - generic [ref=e356]:
+                - generic [ref=e360]: "Сегодня:"
+                - strong [ref=e361]: 10:00 — 18:00 (кассы и вход до 17:00)
+              - generic [aria-hidden] [ref=e363]: 󰅀
+            - generic [ref=e364]: 119017, г. Москва, Малый Толмачевский переулок, 6, стр. 1
+            - link "Подробнее" [ref=e372] [cursor=pointer]:
+              - /url: /for-visitors/museums/dobryi-muzei/
+          - generic [ref=e374]:
+            - link [ref=e375] [cursor=pointer]:
+              - /url: /for-visitors/museums/dom-tretyakovyh/
+            - link "Музей Павла и Сергея Третьяковых" [ref=e376] [cursor=pointer]:
+              - /url: /for-visitors/museums/dom-tretyakovyh/
+            - 'button "Сегодня: 10:00 — 18:00 (кассы и вход до 17:00)" [ref=e380] [cursor=pointer]':
+              - generic [ref=e381]:
+                - generic [ref=e385]: "Сегодня:"
+                - strong [ref=e386]: 10:00 — 18:00 (кассы и вход до 17:00)
+              - generic [aria-hidden] [ref=e388]: 󰅀
+            - generic [ref=e389]: Москва, 1-й Голутвинский переулок, 16, стр. 1
+            - generic [ref=e395]: Дом-музей основателей Третьяковской галереи
+            - generic [ref=e396]:
+              - link "Подробнее" [ref=e397] [cursor=pointer]:
+                - /url: /for-visitors/museums/dom-tretyakovyh/
+              - link "Купить билет" [ref=e398] [cursor=pointer]:
+                - /url: /tickets/#/buy/event/12766
+          - generic [ref=e400]:
+            - link [ref=e401] [cursor=pointer]:
+              - /url: /for-visitors/museums/dom-muzey-v-vasnetsova/
+            - link "Музей Виктора Васнецова" [ref=e402] [cursor=pointer]:
+              - /url: /for-visitors/museums/dom-muzey-v-vasnetsova/
+            - 'button "Сегодня: 10:00 — 17:00 (кассы и вход до 16:00)" [ref=e406] [cursor=pointer]':
+              - generic [ref=e407]:
+                - generic [ref=e411]: "Сегодня:"
+                - strong [ref=e412]: 10:00 — 17:00 (кассы и вход до 16:00)
+              - generic [aria-hidden] [ref=e414]: 󰅀
+            - generic [ref=e415]: г. Москва, переулок Васнецова, 13
+            - generic [ref=e421]: Музей русского художника В.М. Васнецова
+            - generic [ref=e422]:
+              - link "Подробнее" [ref=e423] [cursor=pointer]:
+                - /url: /for-visitors/museums/dom-muzey-v-vasnetsova/
+              - link "Купить билет" [ref=e424] [cursor=pointer]:
+                - /url: /tickets/#/buy/event/3830
+          - generic [ref=e426]:
+            - link [ref=e427] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-kvartira-a-m-vasnetsova/
+            - link "Музей Аполлинария Васнецова" [ref=e428] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-kvartira-a-m-vasnetsova/
+            - 'button "Сегодня: 10:00 — 17:00 (кассы и вход до 16:00)" [ref=e432] [cursor=pointer]':
+              - generic [ref=e433]:
+                - generic [ref=e437]: "Сегодня:"
+                - strong [ref=e438]: 10:00 — 17:00 (кассы и вход до 16:00)
+              - generic [aria-hidden] [ref=e440]: 󰅀
+            - generic [ref=e441]: г. Москва, Фурманный переулок, 6, 3 этаж, кв. 21-22
+            - generic [ref=e447]: Музей русского художника А.М. Васнецова
+            - generic [ref=e448]:
+              - link "Подробнее" [ref=e449] [cursor=pointer]:
+                - /url: /for-visitors/museums/muzey-kvartira-a-m-vasnetsova/
+              - link "Купить билет" [ref=e450] [cursor=pointer]:
+                - /url: /tickets/#/buy/event/3825
+          - generic [ref=e452]:
+            - link [ref=e453] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-khram-svyatitelya-nikolaya-v-tolmachakh/
+            - link "Музей-храм Святителя Николая в Толмачах" [ref=e454] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-khram-svyatitelya-nikolaya-v-tolmachakh/
+            - 'button "Сегодня: 12:00 — 16:00" [ref=e458] [cursor=pointer]':
+              - generic [ref=e459]:
+                - generic [ref=e463]: "Сегодня:"
+                - strong [ref=e464]: 12:00 — 16:00
+              - generic [aria-hidden] [ref=e466]: 󰅀
+            - generic [ref=e467]: г. Москва, Малый Толмачевский переулок, 9
+            - link "Подробнее" [ref=e475] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-khram-svyatitelya-nikolaya-v-tolmachakh/
+          - generic [ref=e477]:
+            - link [ref=e478] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-p-d-korina/
+            - link "Музей Павла Корина" [ref=e479] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-p-d-korina/
+            - generic [ref=e480]: г. Москва, Малая Пироговская, 16с5
+            - generic [ref=e486]: Закрыт на реставрацию
+            - link "Подробнее" [ref=e488] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-p-d-korina/
+          - generic [ref=e490]:
+            - link [ref=e491] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-masterskaya-a-s-golubkinoy/
+            - link "Музей Анны Голубкиной" [ref=e492] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-masterskaya-a-s-golubkinoy/
+            - generic [ref=e493]: г. Москва, Большой Лёвшинский переулок, 12, вход со двора
+            - generic [ref=e499]: Закрыт на реставрацию
+            - link "Подробнее" [ref=e501] [cursor=pointer]:
+              - /url: /for-visitors/museums/muzey-masterskaya-a-s-golubkinoy/
+          - generic [ref=e503]:
+            - link [ref=e504] [cursor=pointer]:
+              - /url: /for-visitors/museums/biblioteka/
+            - link "Научная библиотека" [ref=e505] [cursor=pointer]:
+              - /url: /for-visitors/museums/biblioteka/
+            - 'button "Сегодня: закрыто" [ref=e509] [cursor=pointer]':
+              - generic [ref=e510]:
+                - generic [ref=e514]: "Сегодня:"
+                - strong [ref=e515]: закрыто
+              - generic [aria-hidden] [ref=e517]: 󰅀
+            - generic [ref=e518]: г. Москва, 1-й Кадашевский переулок, 14/13
+            - generic [ref=e524]: Библиотека Третьяковской галереи
+            - link "Подробнее" [ref=e526] [cursor=pointer]:
+              - /url: /for-visitors/museums/biblioteka/
+          - generic [ref=e528]:
+            - link [ref=e529] [cursor=pointer]:
+              - /url: /for-visitors/museums/filial-tretyakovskoy-galerei-v-samare/
+            - link "Третьяковская галерея. Самара" [ref=e530] [cursor=pointer]:
+              - /url: /for-visitors/museums/filial-tretyakovskoy-galerei-v-samare/
+            - 'button "Сегодня: 10:00 — 21:00 (кассы и вход до 20:00)" [ref=e534] [cursor=pointer]':
+              - generic [ref=e535]:
+                - generic [ref=e539]: "Сегодня:"
+                - strong [ref=e540]: 10:00 — 21:00 (кассы и вход до 20:00)
+              - generic [aria-hidden] [ref=e542]: 󰅀
+            - generic [ref=e543]: г. Самара, ул. Ново-Садовая, 149
+            - link "Подробнее" [ref=e551] [cursor=pointer]:
+              - /url: /for-visitors/museums/filial-tretyakovskoy-galerei-v-samare/
+          - generic [ref=e553]:
+            - link [ref=e554] [cursor=pointer]:
+              - /url: /for-visitors/museums/tretyakovskaya-galereya-zapad/
+            - link "Третьяковская галерея. Калининград" [ref=e555] [cursor=pointer]:
+              - /url: /for-visitors/museums/tretyakovskaya-galereya-zapad/
+            - 'button "Сегодня: 10:00 — 20:00 (кассы и вход до 19:00). Общественное пространство открыто для посещения с 10:00 до 20:00" [ref=e559] [cursor=pointer]':
+              - generic [ref=e560]:
+                - generic [ref=e564]: "Сегодня:"
+                - strong [ref=e565]: 10:00 — 20:00 (кассы и вход до 19:00). Общественное пространство открыто для посещения с 10:00 до 20:00
+              - generic [aria-hidden] [ref=e567]: 󰅀
+            - generic [ref=e568]: г. Калининград, Парадная набережная, 3
+            - link "Подробнее" [ref=e576] [cursor=pointer]:
+              - /url: /for-visitors/museums/tretyakovskaya-galereya-zapad/
+          - generic [ref=e578]:
+            - link [ref=e579] [cursor=pointer]:
+              - /url: /for-visitors/museums/filial-tretyakovskoy-galerei-vo-vladivostoke/
+            - link "Третьяковская галерея. Владивосток" [ref=e580] [cursor=pointer]:
+              - /url: /for-visitors/museums/filial-tretyakovskoy-galerei-vo-vladivostoke/
+            - 'button "Сегодня: 10:00 — 19:00" [ref=e584] [cursor=pointer]':
+              - generic [ref=e585]:
+                - generic [ref=e589]: "Сегодня:"
+                - strong [ref=e590]: 10:00 — 19:00
+              - generic [aria-hidden] [ref=e592]: 󰅀
+            - generic [ref=e593]: г. Владивосток, ул. Алеутская, 15
+            - link "Подробнее" [ref=e601] [cursor=pointer]:
+              - /url: /for-visitors/museums/filial-tretyakovskoy-galerei-vo-vladivostoke/
+        - generic [ref=e602]:
+          - button "Previous slide" [disabled] [ref=e603]
+          - generic [ref=e606]: 1 / 5
+          - button "Next slide" [ref=e607] [cursor=pointer]
+      - link "Все музеи на карте" [ref=e611] [cursor=pointer]:
+        - /url: /about/contacts/#all-building
+    - generic [ref=e612]:
+      - heading "Выставки" [level=2] [ref=e613]
+      - generic [ref=e615]:
+        - generic [ref=e616]: "Фильтр:"
+        - list [ref=e617]:
+          - listitem [ref=e618]:
+            - generic [ref=e619] [cursor=pointer]: "#Все"
+      - generic [ref=e620]:
+        - generic [ref=e621]:
+          - link "Уже идет" [ref=e622] [cursor=pointer]:
+            - /url: /exhibitions/o/russkiy-stil/
+          - img "Пушкинская карта" [ref=e623] [cursor=pointer]
+          - generic [ref=e624]:
+            - link "Купить билет" [ref=e625] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/53298
+            - link "Купить комплексный билет" [ref=e626] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/53319
+            - img "Новое" [ref=e628] [cursor=pointer]
+          - generic [ref=e629]:
+            - generic [ref=e630]: 15 декабря 2026 — 27 июня 2027
+            - link "Русский стиль" [ref=e632] [cursor=pointer]:
+              - /url: /exhibitions/o/russkiy-stil/
+          - link "Корпус на Кадашёвской набережной" [ref=e633] [cursor=pointer]:
+            - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+          - link [ref=e639] [cursor=pointer]:
+            - /url: /exhibitions/o/russkiy-stil/
+        - generic [ref=e640]:
+          - link "Уже идет" [ref=e641] [cursor=pointer]:
+            - /url: /exhibitions/o/stili-i-napravleniya-ot-ikony-do-simvolizma/
+          - img "Пушкинская карта" [ref=e642] [cursor=pointer]
+          - generic [ref=e643]:
+            - link "Купить билет" [ref=e644] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/52286
+            - link "Купить комплексный билет" [ref=e645] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/53319/
+            - img "Юбилей Третьяковской галереи" [ref=e647] [cursor=pointer]
+          - generic [ref=e648]:
+            - generic [ref=e649]: 18 ноября 2026 — 16 мая 2027
+            - link "Стили и направления. От иконы до символизма" [ref=e651] [cursor=pointer]:
+              - /url: /exhibitions/o/stili-i-napravleniya-ot-ikony-do-simvolizma/
+          - link "Корпус на Кадашёвской набережной" [ref=e652] [cursor=pointer]:
+            - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+          - link [ref=e658] [cursor=pointer]:
+            - /url: /exhibitions/o/stili-i-napravleniya-ot-ikony-do-simvolizma/
+        - generic [ref=e659]:
+          - link "Уже идет" [ref=e660] [cursor=pointer]:
+            - /url: /exhibitions/o/stili-i-napravleniya-ot-avangarda-do-tsifrovogo-iskusstva/
+          - img "Пушкинская карта" [ref=e661] [cursor=pointer]
+          - generic [ref=e662]:
+            - link "Купить билет" [ref=e663] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/52943
+            - link "Купить комплексный билет" [ref=e664] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/53098
+            - img "Юбилей Третьяковской галереи" [ref=e666] [cursor=pointer]
+          - generic [ref=e667]:
+            - generic [ref=e668]: 24 ноября 2026 — 28 марта 2027
+            - link "Стили и направления. От авангарда до цифрового искусства" [ref=e670] [cursor=pointer]:
+              - /url: /exhibitions/o/stili-i-napravleniya-ot-avangarda-do-tsifrovogo-iskusstva/
+          - link "Новая Третьяковка" [ref=e671] [cursor=pointer]:
+            - /url: /for-visitors/museums/novaya-tretyakovka/
+          - link [ref=e677] [cursor=pointer]:
+            - /url: /exhibitions/o/stili-i-napravleniya-ot-avangarda-do-tsifrovogo-iskusstva/
+        - generic [ref=e678]:
+          - link "Уже идет" [ref=e679] [cursor=pointer]:
+            - /url: /exhibitions/o/vystavka-lev-bakst/
+          - img "Пушкинская карта" [ref=e680] [cursor=pointer]
+          - generic [ref=e681]:
+            - link "Купить билет" [ref=e682] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/51382
+            - img "Юбилей Третьяковской галереи" [ref=e684] [cursor=pointer]
+          - generic [ref=e685]:
+            - generic [ref=e686]: 10 ноября 2026 — 18 апреля 2027
+            - link "Лев Бакст" [ref=e688] [cursor=pointer]:
+              - /url: /exhibitions/o/vystavka-lev-bakst/
+          - link "Инженерный корпус" [ref=e689] [cursor=pointer]:
+            - /url: /for-visitors/museums/inzhenernyy-korpus/
+          - link [ref=e695] [cursor=pointer]:
+            - /url: /exhibitions/o/vystavka-lev-bakst/
+        - generic [ref=e696]:
+          - link "Уже идет" [ref=e697] [cursor=pointer]:
+            - /url: /exhibitions/o/dmitriy-tsaplin-triumf-i-zabvenie/
+          - img "Пушкинская карта" [ref=e698] [cursor=pointer]
+          - link "Купить билет" [ref=e700] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/53178
+          - generic [ref=e701]:
+            - generic [ref=e702]: 4 декабря 2026 — 30 мая 2027
+            - link "Дмитрий Цаплин. Триумф и забвение" [ref=e704] [cursor=pointer]:
+              - /url: /exhibitions/o/dmitriy-tsaplin-triumf-i-zabvenie/
+          - link "Корпус на Кадашёвской набережной" [ref=e705] [cursor=pointer]:
+            - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+          - link [ref=e711] [cursor=pointer]:
+            - /url: /exhibitions/o/dmitriy-tsaplin-triumf-i-zabvenie/
+        - generic [ref=e712]:
+          - link "Уже идет" [ref=e713] [cursor=pointer]:
+            - /url: /exhibitions/o/russkiy-khudozhnik-ivan-lubennikov/
+          - img "Пушкинская карта" [ref=e714] [cursor=pointer]
+          - link "Купить билет" [ref=e716] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/50822
+          - generic [ref=e717]:
+            - generic [ref=e718]: 20 октября 2026 — 14 марта 2027
+            - link "Русский художник Иван Лубенников" [ref=e720] [cursor=pointer]:
+              - /url: /exhibitions/o/russkiy-khudozhnik-ivan-lubennikov/
+          - link "Корпус на Кадашёвской набережной" [ref=e721] [cursor=pointer]:
+            - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+          - link [ref=e727] [cursor=pointer]:
+            - /url: /exhibitions/o/russkiy-khudozhnik-ivan-lubennikov/
+      - generic [ref=e728]: Показать еще
+    - generic [ref=e731]:
+      - heading "События и программы" [level=2] [ref=e732]
+      - generic [ref=e734]:
+        - generic [ref=e735]: "Фильтр:"
+        - list [ref=e736]:
+          - listitem [ref=e737]:
+            - generic [ref=e738] [cursor=pointer]: "#Все"
+          - listitem [ref=e739]:
+            - generic [ref=e740] [cursor=pointer]: "#лекция"
+          - listitem [ref=e741]:
+            - generic [ref=e742] [cursor=pointer]: "#концерт"
+          - listitem [ref=e743]:
+            - generic [ref=e744] [cursor=pointer]: "#творческое занятие"
+          - listitem [ref=e745]:
+            - generic [ref=e746] [cursor=pointer]: "#спектакль"
+          - listitem [ref=e747]:
+            - generic [ref=e748] [cursor=pointer]: "#творческий цикл"
+      - generic [ref=e749]:
+        - generic [ref=e750]:
+          - link "Уже идет" [ref=e751] [cursor=pointer]:
+            - /url: /events/o/masterskaya-spektaklya-teatralizovannaya-programma-po-vystavke-lva-baksta/
+          - link "Купить билет" [ref=e753] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/51226
+          - generic [ref=e754]:
+            - generic [ref=e755]: 29 ноября 2026 — 14 марта 2027
+            - 'link "«Мастерская спектакля»: театрализованная программа по выставке Льва Бакста" [ref=e757] [cursor=pointer]':
+              - /url: /events/o/masterskaya-spektaklya-teatralizovannaya-programma-po-vystavke-lva-baksta/
+          - link "Инженерный корпус" [ref=e758] [cursor=pointer]:
+            - /url: /for-visitors/museums/inzhenernyy-korpus/
+          - link [ref=e764] [cursor=pointer]:
+            - /url: /events/o/masterskaya-spektaklya-teatralizovannaya-programma-po-vystavke-lva-baksta/
+        - generic [ref=e765]:
+          - link "Уже идет" [ref=e766] [cursor=pointer]:
+            - /url: /events/o/master-klass-po-animatsii-azbuka-dvizheniya-8-10-let/
+          - link "Купить билет" [ref=e768] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/52908
+          - generic [ref=e769]:
+            - generic [ref=e770]: 13 декабря 2026 – 28 марта 2027
+            - link "Мастер-класс по анимации «Азбука движения» 8–10 лет" [ref=e772] [cursor=pointer]:
+              - /url: /events/o/master-klass-po-animatsii-azbuka-dvizheniya-8-10-let/
+          - link "Новая Третьяковка" [ref=e773] [cursor=pointer]:
+            - /url: /for-visitors/museums/novaya-tretyakovka/
+          - link [ref=e779] [cursor=pointer]:
+            - /url: /events/o/master-klass-po-animatsii-azbuka-dvizheniya-8-10-let/
+        - generic [ref=e780]:
+          - link "Уже идет" [ref=e781] [cursor=pointer]:
+            - /url: /events/o/master-klass-po-animatsii-geroy-risovannogo-filma-11-14-let/
+          - link "Купить билет" [ref=e783] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/52913
+          - generic [ref=e784]:
+            - generic [ref=e785]: 13 декабря 2026 – 28 марта 2027
+            - link "Мастер-класс по анимации «Герой рисованного фильма» 11–14 лет" [ref=e787] [cursor=pointer]:
+              - /url: /events/o/master-klass-po-animatsii-geroy-risovannogo-filma-11-14-let/
+          - link "Новая Третьяковка" [ref=e788] [cursor=pointer]:
+            - /url: /for-visitors/museums/novaya-tretyakovka/
+          - link [ref=e794] [cursor=pointer]:
+            - /url: /events/o/master-klass-po-animatsii-geroy-risovannogo-filma-11-14-let/
+        - generic [ref=e795]:
+          - link "Уже идет" [ref=e796] [cursor=pointer]:
+            - /url: /events/o/master-klass-russkiy-stil-v-ottenkakh-pasteli/
+          - link "Купить билет" [ref=e798] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/53429
+          - generic [ref=e799]:
+            - generic [ref=e800]: 22 декабря 2026 — 15 июня 2027
+            - link "Мастер-класс «Русский стиль в оттенках пастели»" [ref=e802] [cursor=pointer]:
+              - /url: /events/o/master-klass-russkiy-stil-v-ottenkakh-pasteli/
+          - link "Корпус на Кадашёвской набережной" [ref=e803] [cursor=pointer]:
+            - /url: /for-visitors/museums/korpus-na-kadashevskoi-naberejnoi/
+          - link [ref=e809] [cursor=pointer]:
+            - /url: /events/o/master-klass-russkiy-stil-v-ottenkakh-pasteli/
+        - generic [ref=e810]:
+          - link "Скоро будет" [ref=e811] [cursor=pointer]:
+            - /url: /events/o/tayna-volshebnogo-fonarya-8-11-let/
+          - link "Купить билет" [ref=e813] [cursor=pointer]:
+            - /url: /tickets/#/buy/event/52973
+          - generic [ref=e814]:
+            - generic [ref=e815]: 23 декабря 2026 – 26 декабря 2026
+            - link "Тайна волшебного фонаря. 8–11 лет" [ref=e817] [cursor=pointer]:
+              - /url: /events/o/tayna-volshebnogo-fonarya-8-11-let/
+          - link "Музей Павла и Сергея Третьяковых" [ref=e818] [cursor=pointer]:
+            - /url: /for-visitors/museums/dom-tretyakovyh/
+          - link [ref=e824] [cursor=pointer]:
+            - /url: /events/o/tayna-volshebnogo-fonarya-8-11-let/
+        - generic [ref=e825]:
+          - link "Скоро будет" [ref=e826] [cursor=pointer]:
+            - /url: /events/o/lektsiya-pyetr-i-i-ego-okruzhenie-12-2026/
+          - generic [ref=e827]:
+            - link "Купить билет" [ref=e828] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/47751
+            - link "Купить билет (онлайн лекция)" [ref=e829] [cursor=pointer]:
+              - /url: /tickets/#/buy/event/48301
+          - generic [ref=e830]:
+            - generic [ref=e831]: 23 декабря 2026 19:00
+            - link "Лекция «Пётр I и его окружение»" [ref=e833] [cursor=pointer]:
+              - /url: /events/o/lektsiya-pyetr-i-i-ego-okruzhenie-12-2026/
+          - link "Инженерный корпус" [ref=e834] [cursor=pointer]:
+            - /url: /for-visitors/museums/inzhenernyy-korpus/
+          - link [ref=e840] [cursor=pointer]:
+            - /url: /events/o/lektsiya-pyetr-i-i-ego-okruzhenie-12-2026/
+      - generic [ref=e841]: Показать еще
+    - generic [ref=e843]:
+      - generic [ref=e844]:
+        - heading "Видео Третьяковской галереи" [level=2] [ref=e845]
+        - generic [ref=e847]:
+          - generic [ref=e848]:
+            - img "В искусстве было все" [ref=e851] [cursor=pointer]
+            - img "Парень из деревни" [ref=e857] [cursor=pointer]
+            - img "Игорь Шелковский" [ref=e863] [cursor=pointer]
+            - img "Эрик Булатов" [ref=e869] [cursor=pointer]
+            - img "Спящая царевна" [ref=e875] [cursor=pointer]
+            - img "Леонид Соков" [ref=e881] [cursor=pointer]
+            - img "Быть живым" [ref=e887] [cursor=pointer]
+            - img "Красивое-непривлекательное слово" [ref=e893] [cursor=pointer]
+          - generic [ref=e897]:
+            - button "Previous slide" [disabled] [ref=e898]
+            - generic [ref=e901]: 1 / 3
+            - button "Next slide" [ref=e902] [cursor=pointer]
+      - separator [ref=e906]
+      - generic [ref=e907]:
+        - heading "Коллекция онлайн" [level=2] [ref=e908]
+        - generic [ref=e909]:
+          - link "Гроот Георг Христоф (Кристоф) Портрет императрицы Елизаветы Петровны в черном маскарадном домино с маской в руке 1748" [ref=e911] [cursor=pointer]:
+            - /url: https://my.tretyakov.ru/app/masterpiece/20093
+            - generic [ref=e913]: Гроот Георг Христоф (Кристоф)
+            - generic [ref=e914]: Портрет императрицы Елизаветы Петровны в черном маскарадном домино с маской в руке 1748
+          - link "Михаил Ларионов Афиша-программа выступлений «Русских балетов С. Дягилева» 1923" [ref=e916] [cursor=pointer]:
+            - /url: https://my.tretyakov.ru/app/masterpiece/50436
+            - generic [ref=e918]: Михаил Ларионов
+            - generic [ref=e919]: Афиша-программа выступлений «Русских балетов С. Дягилева» 1923
+          - link "Лев Бакст Портрет З.Н. Гиппиус 1906" [ref=e921] [cursor=pointer]:
+            - /url: https://my.tretyakov.ru/app/masterpiece/21537
+            - generic [ref=e923]: Лев Бакст
+            - generic [ref=e924]: Портрет З.Н. Гиппиус 1906
+        - link "Вся коллекция" [ref=e926] [cursor=pointer]:
+          - /url: https://my.tretyakov.ru/app/gallery?lang=ru
+    - separator [ref=e928]
+    - generic [ref=e931]:
+      - heading "Новости" [level=2] [ref=e932]
+      - generic [ref=e933]:
+        - link "Режим работы Третьяковской галереи в новогодние праздники" [ref=e934] [cursor=pointer]:
+          - /url: /news/rezhim-raboty-tretyakovskoy-galerei-v-novogodnie-prazdniki-27/
+        - link "В Третьяковской галерее в Калининграде открылась выставка «Великолепный Эрмитаж»" [ref=e938] [cursor=pointer]:
+          - /url: /news/v-filiale-tretyakovskoy-galerei-v-kaliningrade-otkrylas-multimediynaya-vystavka/
+      - link "Все новости" [ref=e943] [cursor=pointer]:
+        - /url: /news/
+    - separator [ref=e945]
+    - generic [ref=e947]:
+      - generic [ref=e948]: Просветительский проект Третьяковской галереи о прошлом и настоящем отечественного искусства.
+      - generic [ref=e953]:
+        - generic [ref=e954]: Рассказываем обо всем
+        - strong [ref=e955]: через призму русского искусства
+      - link "Перейти на сайт" [ref=e957] [cursor=pointer]:
+        - /url: https://lavrus.tretyakov.ru/?utm_source=saitgtg&utm_medium=refferal&utm_campaign=bannermain&utm_content=button
+    - separator [ref=e960]
+    - separator [ref=e964]
+  - generic [ref=e967]:
+    - paragraph [ref=e968]:
+      - text: Мы обрабатываем файлы cookie, чтобы улучшить работу сайта. Оставаясь на сайте, вы соглашаетесь с
+      - link "пользовательским соглашением" [ref=e969] [cursor=pointer]:
+        - /url: /upload/privacy_policy_gtg_museum.pdf
+      - text: . Вы можете запретить сохранение cookies в настройках браузера.
+    - button "Соглашаюсь" [ref=e970] [cursor=pointer]
+  - contentinfo [ref=e971]:
+    - generic [ref=e973]:
+      - link "Третьяковская галерея. Главная страница" [ref=e975] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e981]:
+        - generic [ref=e982]:
+          - generic [ref=e983]: О музее
+          - list [ref=e984]:
+            - listitem [ref=e985]:
+              - link "Ответы на частые вопросы" [ref=e986] [cursor=pointer]:
+                - /url: /about/faq/
+            - listitem [ref=e987]:
+              - link "История" [ref=e988] [cursor=pointer]:
+                - /url: /about/history/
+            - listitem [ref=e989]:
+              - link "Проекты" [ref=e990] [cursor=pointer]:
+                - /url: /about/projects/
+            - listitem [ref=e991]:
+              - link "Попечительский совет" [ref=e992] [cursor=pointer]:
+                - /url: /about/board-of-trustees/
+            - listitem [ref=e993]:
+              - link "Фонд поддержки" [ref=e994] [cursor=pointer]:
+                - /url: /about/fond/
+            - listitem [ref=e995]:
+              - link "Контакты" [ref=e996] [cursor=pointer]:
+                - /url: /about/contacts/
+            - listitem [ref=e997]:
+              - link "Карта cайта" [ref=e998] [cursor=pointer]:
+                - /url: /sitemap/
+            - listitem [ref=e999]:
+              - link "Студии и творческие мастерские" [ref=e1000] [cursor=pointer]:
+                - /url: /about/workshops/
+        - generic [ref=e1001]:
+          - generic [ref=e1002]: Выставки
+          - list [ref=e1003]:
+            - listitem [ref=e1004]:
+              - link "Текущие выставки" [ref=e1005] [cursor=pointer]:
+                - /url: /exhibitions/tekushchie-vystavki/
+            - listitem [ref=e1006]:
+              - link "Будущие выставки" [ref=e1007] [cursor=pointer]:
+                - /url: /exhibitions/budushchie-vystavki/
+            - listitem [ref=e1008]:
+              - link "Внешние выставки" [ref=e1009] [cursor=pointer]:
+                - /url: /exhibitions/arkhiv-vystavok/
+            - listitem [ref=e1010]:
+              - link "Постоянные экспозиции" [ref=e1011] [cursor=pointer]:
+                - /url: /exhibitions/postoyannye-ekspozitsii/
+        - generic [ref=e1012]:
+          - generic [ref=e1013]: Посетителям
+          - list [ref=e1014]:
+            - listitem [ref=e1015]:
+              - link "Здания и часы работы" [ref=e1016] [cursor=pointer]:
+                - /url: /museums/
+            - listitem [ref=e1017]:
+              - link "Билеты, льготы и бесплатные дни" [ref=e1018] [cursor=pointer]:
+                - /url: /tickets/afisha/
+            - listitem [ref=e1019]:
+              - link "Экскурсии" [ref=e1020] [cursor=pointer]:
+                - /url: /for-visitors/excursions/
+            - listitem [ref=e1021]:
+              - link "Контакты и отзывы" [ref=e1022] [cursor=pointer]:
+                - /url: /about/contacts/
+            - listitem [ref=e1023]:
+              - link "Доступный музей" [ref=e1024] [cursor=pointer]:
+                - /url: /for-visitors/dostupnyi-musei/
+        - generic [ref=e1025]:
+          - generic [ref=e1026]: Наука в музее
+          - list [ref=e1027]:
+            - listitem [ref=e1028]:
+              - link "Научные отделы" [ref=e1029] [cursor=pointer]:
+                - /url: /about/science/
+        - generic [ref=e1030]:
+          - generic [ref=e1031]: Билеты
+          - list [ref=e1032]:
+            - listitem [ref=e1033]:
+              - link "Купить билет" [ref=e1034] [cursor=pointer]:
+                - /url: /tickets/afisha/
+            - listitem [ref=e1035]:
+              - link "Возвраты" [ref=e1036] [cursor=pointer]:
+                - /url: /tickets/#/refund
+      - generic [ref=e1037]:
+        - generic [ref=e1038]:
+          - generic [ref=e1039]: Подпишитесь на новости
+          - generic [ref=e1040]:
+            - generic [ref=e1041]:
+              - generic [ref=e1044]:
+                - group [aria-hidden]
+                - generic [ref=e1045]:
+                  - generic: Эл.почта
+                  - textbox "Эл.почта" [ref=e1046]
+              - button "Подписаться" [ref=e1047] [cursor=pointer]
+            - generic [ref=e1050]:
+              - img "Капча" [ref=e1051]
+              - generic [ref=e1055]:
+                - group [aria-hidden]
+                - generic [ref=e1056]:
+                  - generic: Введите код
+                  - textbox "Введите код" [ref=e1057]
+            - generic [ref=e1060] [cursor=pointer]:
+              - generic [ref=e1061]:
+                - generic [aria-hidden] [ref=e1062]: 󰄱
+                - checkbox "Подписываясь на рассылку, Вы соглашаетесь с политикой обработки персональных данных" [ref=e1063]
+              - generic [ref=e1066]:
+                - text: Подписываясь на рассылку, Вы соглашаетесь с
+                - link "политикой обработки персональных данных" [ref=e1067]:
+                  - /url: /upload/privacy_policy_gtg_museum.pdf
+        - generic [ref=e1069]:
+          - generic [ref=e1070]: Давайте дружить
+          - generic [ref=e1071]:
+            - link "ВКонтакте" [ref=e1072] [cursor=pointer]:
+              - /url: https://vk.com/tretyakovgallery
+            - link "Youtube" [ref=e1076] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/stg
+            - link "Rutube" [ref=e1082] [cursor=pointer]:
+              - /url: https://rutube.ru/channel/25592111/
+            - link "Tripadvisor" [ref=e1090] [cursor=pointer]:
+              - /url: https://www.tripadvisor.ru/Attraction_Review-g298484-d300237-Reviews-The_State_Tretyakov_Gallery-Moscow_Central_Russia.html
+            - link "Telegram" [ref=e1101] [cursor=pointer]:
+              - /url: https://t.me/s/GT_Gallery
+            - link "Max" [ref=e1105] [cursor=pointer]:
+              - /url: https://max.ru/tretyakovgallery
+            - link "Одноклассники" [ref=e1110] [cursor=pointer]:
+              - /url: https://ok.ru/tretyakovgallery
+            - link "Mave" [ref=e1116] [cursor=pointer]:
+              - /url: https://tgallery.mave.digital/
+    - generic [ref=e1122]:
+      - link [ref=e1124] [cursor=pointer]:
+        - /url: https://culture.gov.ru/
+        - img "МИНИСТЕРСТВО КУЛЬТУРЫ РОССИЙСКОЙ ФЕДЕРАЦИИ" [ref=e1125]
+      - generic [ref=e1126]:
+        - button "Сообщить об ошибке" [ref=e1127] [cursor=pointer]
+        - link "Оценка качества услуг учреждений культуры" [ref=e1130] [cursor=pointer]:
+          - /url: http://quality.mkrf.ru/
+        - generic [ref=e1133]:
+          - img "QR-код" [ref=e1135]
+          - generic [ref=e1136]:
+            - text: Чтобы оценить условия предоставления услуг, сканируйте QR-код или пройдите по
+            - link "ссылке" [ref=e1137] [cursor=pointer]:
+              - /url: https://bus.gov.ru/qrcode/rate/444633
+    - generic [ref=e1140]:
+      - list [ref=e1142]:
+        - listitem [ref=e1143]:
+          - link "Политика конфиденциальности" [ref=e1144] [cursor=pointer]:
+            - /url: /upload/privacy_policy_gtg_museum.pdf
+        - listitem [ref=e1145]:
+          - link "Условия использования материалов сайта" [ref=e1146] [cursor=pointer]:
+            - /url: /about/copirith/
+      - generic [ref=e1147]:
+        - generic [ref=e1148]: 2026 © Государственная Третьяковская галерея
+        - generic [ref=e1151]:
+          - text: Разработка сайта -
+          - link "Infospice" [ref=e1152] [cursor=pointer]:
+            - /url: https://www.infospice.ru/
+  - generic: 󰅖
+```
+
+# Test source
+
+```ts
+  1  | import { HeaderComponent } from './components/Header.component.js';
+  2  | 
+  3  | export class HomePage {
+  4  |   constructor(page) {
+  5  |     this.page = page;
+  6  |     this.header = new HeaderComponent(page);
+  7  |   }
+  8  | 
+  9  |   async goto() {
+  10 |     console.log('Открываем главную страницу...');
+> 11 |     await this.page.goto('https://www.tretyakovgallery.ru/?lang=ru');
+     |                     ^ Error: page.goto: Test timeout of 30000ms exceeded.
+  12 |     await this.page.waitForLoadState('networkidle');
+  13 |     console.log('Главная страница загружена');
+  14 |   }
+  15 | }
+```
